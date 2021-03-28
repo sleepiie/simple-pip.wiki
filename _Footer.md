@@ -16,5 +16,6 @@
   <a href="https://github.com/sleepiie/simple-pip/blob/master/LICENSE.md" target="_blank">
     <img alt="pull requests" src="https://img.shields.io/github/issues-pr/sleepiie/simple-pip?style=for-the-badge" />
   </a>
-A simple Chrome extension to pop out videos, which expands on [Google's official extension](https://chrome.google.com/webstore/detail/picture-in-picture-extens/hkgfoiooedgoejojocmhlaklaeopbecg).
+
+A simple Chrome extension to pop out videos.
 </p>
