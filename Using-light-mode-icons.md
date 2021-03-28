@@ -1,5 +1,3 @@
-# Light mode compatible
-
 If you use Chrome Light Mode, a set of supplementary icons are available under the **light-mode-icons** branch.
 
 1. Download the [light mode icons](https://github.com/sleepiie/simple-pip/tree/light-mode-icons) branch
